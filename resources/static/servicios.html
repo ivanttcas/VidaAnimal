@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Servicios - Veterinaria Vida Animal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="estilos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="imagenes/logotipo.png" alt="Logo" class="logo-img" />
+                <span class="vr mx-1"></span>
+                <span class="fw-bold text-success">Vida Animal</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="adopcion.html">Galería de Mascotas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="veterinaria.html">Veterinaria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-success fw-semibold" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Canal de Reclamos y Mejoras
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Sugerencias.html">Sugerencias</a></li>
+                            <li><a class="dropdown-item" href="Reclamaciones.html">Reclamaciones</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control form-control-sm" type="search" placeholder="Buscar..."
+                        aria-label="Buscar" />
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 text-center bg-light border-bottom">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Nuestros Servicios</h1>
+            <p class="lead text-muted">Conoce todo lo que ofrecemos para el bienestar de tu mascota.</p>
+        </div>
+    </section>
+
+
+    <!-- Contenedor de Servicios -->
+    <div class="container my-5">
+        <div class="row g-4" id="listaServicios">
+            <!-- Aquí se mostrarán los servicios dinámicamente -->
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Desparasitación Interna -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-pills fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Desparasitación Interna</h5>
+                        <p class="text-muted">Eliminación de parásitos intestinales para mantener una buena salud.</p>
+                    </div>
+                </div>
+
+                <!-- Odontología Veterinaria -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-tooth fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Odontología Veterinaria</h5>
+                        <p class="text-muted">Limpieza y tratamiento dental profesional para mascotas.</p>
+                    </div>
+                </div>
+
+                <!-- Hospitalización 24/7 -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-procedures fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Hospitalización 24/7</h5>
+                        <p class="text-muted">Atención médica intensiva y monitoreo constante en casos graves.</p>
+                    </div>
+                </div>
+
+                <!-- Radiografías y Ecografías -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-x-ray fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Diagnóstico por Imágenes</h5>
+                        <p class="text-muted">Ecografías y radiografías para diagnósticos precisos.</p>
+                    </div>
+                </div>
+
+                <!-- Vacunación -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-syringe fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Vacunación</h5>
+                        <p class="text-muted">Protección contra enfermedades comunes con vacunas seguras.</p>
+                    </div>
+                </div>
+
+                <!-- Emergencias 24 Horas -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-ambulance fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Emergencias 24 Horas</h5>
+                        <p class="text-muted">Respuesta rápida y eficaz en casos de urgencia veterinaria.</p>
+                    </div>
+                </div>
+
+                <!-- Control Nutricional -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-apple-alt fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Control Nutricional</h5>
+                        <p class="text-muted">Asesoría personalizada para una dieta adecuada y saludable.</p>
+                    </div>
+                </div>
+
+                <!-- Peluquería y Estética -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-cut fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Estética y Baño</h5>
+                        <p class="text-muted">Baño, corte de pelo, limpieza de oídos y más para consentir a tu mascota.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Consulta a Domicilio -->
+                <div class="col-md-4">
+                    <div class="servicio text-center p-4 border rounded-4 h-100 shadow-sm">
+                        <i class="fas fa-truck-medical fa-3x text-success mb-3"></i>
+                        <h5 class="fw-semibold">Consulta a Domicilio</h5>
+                        <p class="text-muted">Atención veterinaria en la comodidad de tu hogar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-top py-4 text-center">
+        <div class="container">
+            <p class="mb-1 text-muted">📍 Av. Mascotas Felices 123 - Ciudad Lima</p>
+            <p class="mb-1 text-muted">📞 (123) 456-7890</p>
+            <p class="mb-0 text-muted">&copy; 2025 Vida Animal. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+    <script src="servicios.js"></script>
+</body>
+
+</html>
